@@ -1,0 +1,36 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #c9ddf1;
+  margin: 0;
+  color: #333;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 12px 20px;
+  display: flex;
+  gap: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+  text-decoration: none;
+  color: #1f3c88;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #2e8b57;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 20%;
+  height: auto;
+}

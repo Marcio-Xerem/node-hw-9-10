@@ -1,0 +1,16 @@
+extends layout
+
+block content
+  h1= title
+  p Selecione um arquivo para download.
+  p Caso não haja arquivos, verifique a pasta public/files.
+  p Para adicionar novos arquivos, coloque-os na pasta public/files.
+  ul
+    each arquivo in arquivos
+      li
+        a(href=`/arquivo/files/${arquivo}`) Baixar #{arquivo}
+
+  a(href='/') ← Voltar à página inicial
+    if arquivos.length === 0
+      p Não há arquivos disponíveis para download.
+      p Coloque arquivos na pasta public/files para disponibilizá-los.

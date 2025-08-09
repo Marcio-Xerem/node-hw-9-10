@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nome": "Alice Martins",
+    "email": "alice.martins@email.com",
+    "dataNascimento": "1994-05-21"
+  },
+  {
+    "id": 2,
+    "nome": "Bruno Souza",
+    "email": "bruno.souza@email.com",
+    "dataNascimento": "1988-04-09"
+  },
+  {
+    "id": 4,
+    "nome": "Daniel Silva",
+    "email": "daniel.silva@email.com",
+    "dataNascimento": "1985-09-17"
+  },
+  {
+    "id": 5,
+    "nome": "Eduarda Lima",
+    "email": "eduarda.lima@email.com",
+    "dataNascimento": "1997-02-28"
+},
+  {
+    "id": 6,
+    "nome": "Fernando Costa",
+    "email": "fernando.costa@email.com",
+    "dataNascimento": "1992-08-03"
+  },
+  {
+    "id": 7,
+    "nome": "Gabriela Castro",
+    "email": "gabriela.castro@email.com",
+    "dataNascimento": "1995-11-22"
+  },
+  {
+    "id": 8,
+    "nome": "Hugo Almeida",
+    "email": "hugo.almeida@email.com",
+    "dataNascimento": "2000-07-19"
+  },
+  {
+    "id": 9,
+    "nome": "Ivana Rodrigues",
+    "email": "ivana.rodrigues@email.com",
+    "dataNascimento": "1989-06-12"
+  },
+  {
+    "id": 10,
+    "nome": "Jorge Farias",
+    "email": "jorge.farias@email.com",
+    "dataNascimento": "1978-01-29"
+  }
+]

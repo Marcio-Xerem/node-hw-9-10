@@ -1,0 +1,22 @@
+extends layout
+
+block content
+  if cliente
+    h1 Detalhes do Cliente
+    table
+      tbody
+        tr
+          th Código
+          td= cliente.id
+        tr
+          th Nome
+          td= cliente.nome
+        tr
+          th Email
+          td= cliente.email
+        tr
+          th Data de Nascimento
+          td= cliente.dataNascimento
+  else
+    h2 Cliente não encontrado
+  a(href="/clientes") Voltar à lista de clientes
